@@ -1,0 +1,12 @@
+.container {
+  --max-width: 375px;
+  width: min(100% - var(--px-lg) * 2, var(--max-width));
+  margin-inline: auto;
+  border: 1px solid red;
+}
+
+@media (width >= 80em) {
+  .container {
+    --max-width: 80rem;
+  }
+}
