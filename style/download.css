@@ -15,6 +15,7 @@
   .buttons {
     flex-wrap: wrap;
     margin-top: 2rem;
+    /* Coloquei largura para deixar os botões com o mesmo tamanho */
     width: 10rem;
   }
 
